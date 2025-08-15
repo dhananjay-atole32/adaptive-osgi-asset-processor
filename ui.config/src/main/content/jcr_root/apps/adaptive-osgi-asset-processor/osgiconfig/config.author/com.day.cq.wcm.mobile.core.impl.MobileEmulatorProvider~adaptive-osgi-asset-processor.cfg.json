@@ -1,0 +1,6 @@
+{
+  "mobile.resourceTypes": [
+    "adaptive-osgi-asset-processor/components/page"
+  ],
+  "README": "Indicate which page resource types should display the mobile emulators."
+}

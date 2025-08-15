@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/adaptive-osgi-asset-processor" mode="merge"/>
+    <filter root="/content/adaptive-osgi-asset-processor" mode="merge"/>
+    <filter root="/content/dam/adaptive-osgi-asset-processor" mode="merge">
+        <exclude pattern="/content/dam/adaptive-osgi-asset-processor(/.*)?"/>
+        <include pattern="/content/dam/adaptive-osgi-asset-processor/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/adaptive-osgi-asset-processor/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/adaptive-osgi-asset-processor" mode="merge"/>
+</workspaceFilter>

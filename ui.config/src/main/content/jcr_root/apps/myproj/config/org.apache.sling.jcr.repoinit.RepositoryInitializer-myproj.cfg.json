@@ -1,0 +1,5 @@
+{
+  "scripts": [
+    "create service user dm-reprocess-svc\nset ACL for dm-reprocess-svc\n  allow jcr:read,rep:write on /content/dam\n  allow jcr:read on /conf\n  allow jcr:read on /bin/asynccommand\nend"
+  ]
+}
